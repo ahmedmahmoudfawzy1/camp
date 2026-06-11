@@ -6,12 +6,12 @@ import Footer from "../components/footer/Footer";
 export default function Mainlayout() {
   return (
     <div>
-      <Navbar />
-      <HeroSection />
+      {/* <Navbar /> */}
+      {/* <HeroSection /> */}
       <main className="bg-[#F5F5F5]">
         <Outlet />
       </main>
-      <Footer />
+      {/* <Footer /> */}
     </div>
   );
 }

@@ -6,6 +6,7 @@ import Register from "./pages/Auth/Register";
 import Login from "./pages/Auth/Login";
 import Shop from "./pages/shop/Shop";
 import About from "./pages/about/About";
+import BookDetails from "./pages/shop/BookDetails";
 
 const router = createBrowserRouter([
   {
@@ -32,6 +33,10 @@ const router = createBrowserRouter([
       {
         path: "/login",
         element: <Login />,
+      },
+      {
+        path: "/book-details/:id",
+        element: <BookDetails />,
       },
     ],
   },
